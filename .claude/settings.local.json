@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Dominic\\\\Desktop\\\\Roblox Projects\\\\Full Game\\\\CriticalAdventure\" -Recurse -Filter \"*.lua\")",
+      "Bash(Select-Object -First 30 FullName)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Dominic\\\\Desktop\\\\Roblox Projects\\\\Full Game\\\\CriticalAdventure\" -Recurse -Directory)",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Users\\\\Dominic\\\\Desktop\\\\Roblox Projects\\\\Full Game\\\\CriticalAdventure\" -Recurse -Directory | Select-Object -First 100 | ForEach-Object { $_.FullName })",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Users\\\\Dominic\\\\Desktop\\\\Roblox Projects\\\\Full Game\\\\CriticalAdventure\\\\Critical Adventure\\\\src\\\\ReplicatedStorage\\\\Items\" -Recurse -File | ForEach-Object { $_.FullName })",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Dominic\\\\Desktop\\\\Roblox Projects\\\\Full Game\\\\CriticalAdventure\\\\Critical Adventure\\\\src\\\\ReplicatedStorage\\\\Items\\\\\" -Recurse | Select-Object FullName, PSIsContainer | Format-Table -AutoSize)",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Users\\\\Dominic\\\\Desktop\\\\Roblox Projects\\\\Full Game\\\\CriticalAdventure\" -Recurse -Directory | Select-Object -First 30 | ForEach-Object { $_.FullName })",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Users\\\\Dominic\\\\Desktop\\\\Roblox Projects\\\\Full Game\\\\CriticalAdventure\\\\Critical Adventure\" -Recurse -Directory | Where-Object { $_.Name -match \"Items|Inventory|GUI\" })",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Dominic\\\\Desktop\\\\Roblox Projects\\\\Full Game\\\\CriticalAdventure\\\\Critical Adventure\\\\src\\\\ReplicatedStorage\\\\PlayerAttacks\" -Recurse)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Dominic\\\\Desktop\\\\Roblox Projects\\\\Full Game\\\\CriticalAdventure\" -Directory)",
+      "Bash(Select-Object -ExpandProperty Name)"
+    ]
+  }
+}
